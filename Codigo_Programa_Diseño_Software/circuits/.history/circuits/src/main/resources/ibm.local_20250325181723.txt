@@ -1,0 +1,26 @@
+from qiskit_aer import AerSimulator
+from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+from qiskit.visualization import plot_histogram
+
+# Definimos los registros cuánticos y clásicos
+qreg = QuantumRegister({TOTAL_QUBITS}, 'q')
+creg = ClassicalRegister({OUTPUT_QUBITS}, 'c')
+circuit = QuantumCircuit(qreg, creg)
+
+# Inicializar qubits de salida
+{INIT_QUBITS}
+
+# Aplicar puertas lógicas según la tabla de verdad
+{GATES}
+
+# Medición de los qubits de salida
+{MEASUREMENTS}
+
+# Simulación del circuito
+simulator = AerSimulator()
+job = simulator.run(circuit, shots=1000)
+result = job.result()
+counts = result.get_counts()
+
+print('Resultados de la simulación:')
+print(counts)

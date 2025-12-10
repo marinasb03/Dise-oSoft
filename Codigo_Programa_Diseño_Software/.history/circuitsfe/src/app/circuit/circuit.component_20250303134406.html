@@ -1,0 +1,10 @@
+<strong> Number of input bits:</strong>
+<input type="number" [(ngModel)]="inputQubits" min="1" max="10">
+<br>
+
+<strong> Number of output bits:</strong>
+<input type="number" [(ngModel)]="outputQubits" min="1" max="10">
+
+<br>
+
+<button (click)="buildMatrix()" [disabled]=" inputQubits!<=0 || outputQubits!<=0 ">Build matrix</button>  

@@ -1,0 +1,3 @@
+imports...
+qgrep = QuantumRegister(#QUBITS#, 'q')
+cgre

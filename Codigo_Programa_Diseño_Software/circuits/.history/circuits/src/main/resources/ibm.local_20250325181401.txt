@@ -1,0 +1,13 @@
+from qiskit_aer import AerSimulator
+from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+from qiskit.primitives import Sampler
+from qiskit.circuit.library.standard_gates import *
+from qiskit.visualization import plot_histogram
+from qiskit.quantum_info.operators import Operator
+from math import pi
+import numpy as np
+from qiskit.visualization import plot_state_city
+from qiskit.visualization import plot_histogram
+from qiskit.circuit.library import MCMT
+
+# El código del circuito se generará aquí...

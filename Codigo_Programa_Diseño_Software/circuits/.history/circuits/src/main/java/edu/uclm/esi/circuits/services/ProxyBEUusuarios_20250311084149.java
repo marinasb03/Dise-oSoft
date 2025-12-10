@@ -1,0 +1,6 @@
+package edu.uclm.esi.circuits.services;
+
+public class ProxyBEUusuarios {
+    
+
+}

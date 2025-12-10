@@ -1,0 +1,5 @@
+imports...
+qrep = QuantumRegister(#QUBITS#, 'q')
+crep = ClassicalRegister(#OUTPUT QUBITS#,'c')
+
+circuit = QuantumCircuit(qrep

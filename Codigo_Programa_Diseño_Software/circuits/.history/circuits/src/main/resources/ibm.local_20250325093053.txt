@@ -1,0 +1,27 @@
+from qiskit_aer import AerSimulator
+from qiskit import QuantumRegister, ClassicalRegister, QuantumCircuit
+from qiskit.primitives import Sampler
+from qiskit.circuit.library.standard_gates import *
+from qiskit.visualization import plot_histogram
+from qiskit.quantum_info.operators import Operator
+from math import pi
+import numpy
+from qiskit.visualization import plot_state_city
+from qiskit.circuit.library import MCMT
+
+qrep = QuantumRegister(#QUBITS#, 'q')
+crep = ClassicalRegister(#OUTPUT QUBITS#,'c')
+circuit = QuantumCircuit(qrep,crep)
+
+#INITIALIZE#
+
+#CIRCUIT#
+
+#MEASURE#
+
+sampler = AerSimulator(method='statevector')
+job = sampler.run(circuit, shots=1000)
+result = job.result()
+
+histogram = result.get_counts()
+print(histogram)
